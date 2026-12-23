@@ -45,7 +45,7 @@ dependency_overrides:
   file_selector_windows: 0.9.3+5
 
 dev_dependencies:
-  bloc_test: ^10.0.0
+  bloc_test: ^10.0.2
   flutter_test:
     sdk: flutter
   mocktail: ^1.0.5
